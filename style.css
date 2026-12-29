@@ -1,0 +1,21 @@
+@font-face{
+    src: url(fonts/Electrolize-Regular.ttf);
+    font-family: Electro;
+}
+body{
+    background-color: black;
+    color: white;
+    font-family: Electro;
+}
+body::selection{
+    background-color: gray;
+    color: #3cff3c;
+}
+
+div{
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    background-color: white;
+    opacity: 100; 
+}
